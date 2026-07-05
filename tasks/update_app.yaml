@@ -1,0 +1,17 @@
+  - name: update all packages
+    apt:
+      update_cache=yes
+
+  - name: install packages
+    apt:
+      name:
+        - htop
+        - curl
+        - ca-certificates
+        - git
+        - net-tools
+        - traceroute
+        - vim
+        - iptables-persistent
+        - cron
+      state: present

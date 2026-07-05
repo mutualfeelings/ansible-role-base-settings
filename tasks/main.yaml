@@ -1,0 +1,23 @@
+#SPDX-License-Identifier: MIT-0
+---
+# tasks file for ansible-role-base-settings
+
+- name: update_apps
+  import_tasks: update_apps.yml
+  tags :
+    - update_apps
+
+- name: hostname
+  import_tasks: hostname.yml
+  tags :
+    - hostname
+
+- name: username
+  import_tasks: username.yml
+  tags :
+    - username
+
+- name: timezone
+  import_tasks: timezone.yml
+  tags :
+    - timezone
